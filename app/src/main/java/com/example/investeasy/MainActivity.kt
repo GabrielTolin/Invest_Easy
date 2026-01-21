@@ -54,8 +54,6 @@ class MainActivity : AppCompatActivity() {
 
         //VF = aporte * ((1 + juros)^meses - 1) / juros
 
-
-
         btnCalcular.setOnClickListener {
 
             //Validação
